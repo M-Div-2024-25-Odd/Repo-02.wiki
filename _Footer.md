@@ -47,12 +47,20 @@ MARKET INFORMATION:
 
 
 
-PROBLEM DEFINATION:
-                                                         WIRE BENDING MACHINE
-| No. | Description                                                                                                               |
-|-----|---------------------------------------------------------------------------------------------------------------------------|
-| 1   | The client requires a wire bending machine which is chargeable and automatic with any shape of a machine. It should bend any type of wire provided and it should be highly durable as per their requirement. The body of the machine can be made of any material. |
-| 2   | The client requires a wire bending machine which is chargeable and automatic with any shape of a machine. It should bend any type of wire provided and it should be highly durable as per their requirement. The body of the machine can be made of any material. The budget of the machine should be around Rs. 3200, and its size should be 2m x 2m x 2m. The machine should bend at least 1 wire at a time, the color should be black, and it should weigh a maximum of 3 kg. |
-| 3   | The client requires a wire bending machine which is chargeable and automatic with any shape of a machine. It should bend any type of wire provided and it should be highly durable as per their requirement. The body of the machine can be made of any material. The budget of the machine should be around Rs. 3200, and its size should be 2m x 2m x 2m. The machine should bend at least 1 wire at a time, the color should be black, and it should weigh a maximum of 3 kg. The machine should bend the wire properly and provide all the required notifications. It should also have gesture controls where the wire rotates on any axis, which indicates on and off, ensuring it bends the wire properly. |
+Identifying clients objectives :
+                                                         
+| Sl No | Objectives                   |
+|-------|------------------------------|
+| 1     | Semiautomatic                 |
+| 2     | Should be portable.                |
+| 3     | user friendly to use                 |
+| 4     | Bend wire in less time                 |
+
+problem definition 1.1
+
+
+
+Design a semiautomatic wire bending  machine ,which should be user friendly ,braids ample amount in less time and be portable.
+
 
 
