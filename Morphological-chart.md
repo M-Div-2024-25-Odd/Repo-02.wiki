@@ -20,10 +20,10 @@ Activity 1
 
 | Serial No. | Subfunctions                     | Concept 1              | Concept 2             | Concept 3             | Concept 4             |
 |------------|----------------------------------|------------------------|-----------------------|-----------------------|-----------------------|
-| 1          | Motor                            | DC Motor               | Servo Motor           | Stepper               | Servo Motor           |
-| 2          | Sensor                           | Microphone             | IR Sensor Module      | RTD Sensor            | IR Sensor             |
-| 3          | Light                            | Red Green Blue LED     | DIP LEDs              | SMD LEDs              | Red Green Blue LED    |
-| 4          | Type of Wire                    | Carbon Steel           | Stainless Steel       | Metal Alloy Wire      | Carbon Steel          |
-| 5          | Rotation of Wire                | 90 Degree Right        | 180 Degree Right      | 90 Degree Left        | 90 Degree Right       |
+| 1          | Motion of wire                           | DC Motor               | Servo Motor           | Stepper               | Servo Motor           |
+| 2          | sensing the wire                   | Microphone             | IR Sensor Module      | RTD Sensor            | IR Sensor             |
+| 3          | indicating of wire                          | Red Green Blue LED     | DIP LEDs              | SMD LEDs              | Red Green Blue LED    |
+| 4          |bending tool                   | Carbon Steel           | Stainless Steel       | Metal Alloy Wire      | Carbon Steel          |
+| 5          | movement of wire               | 90 Degree Right        | 180 Degree Right      | 90 Degree Left        | 90 Degree Right       |
 | 6          | Process Completion Indicator     | LED Indicator          | LCD Screen Display     | Buzzer                | LED Indicator         |
 
