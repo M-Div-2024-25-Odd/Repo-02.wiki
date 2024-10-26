@@ -11,7 +11,7 @@ Activity 1
  
 | Serial No. | Subfunctions               | Means 1           | Means 2          | Means 3            | Means 4            |
 |------------|----------------------------|-------------------|-------------------|---------------------|---------------------|
-| 1          | Stepper Motor            | DC Motor          | Servo Motor       | AC Gearmotor        |                     |
+| 1          | Motion of wire           | DC Motor          | Servo Motor       | AC Gearmotor        |    stepper motor                 |
 | 2          | Sensing the Wire           | RTDS Sensor       | Microphone        | Accelerometer       | IR Sensor Module     |
 | 3          | Indication of Wire         | COB LEDs          | SMD LEDs          | DIP LEDs            | RED GREEN BLUE LED  |
 | 4          | Bending Tool               | Metal Alloy Wire  | Carbon Steel Wire  | Stainless Steel     | Galvanized Wire      |
