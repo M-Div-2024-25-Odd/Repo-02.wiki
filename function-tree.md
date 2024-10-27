@@ -1,3 +1,12 @@
+
+![Team-02 xlsx - Google Sheets - Google Chrome 10_27_2024 7_07_40 PM](https://github.com/user-attachments/assets/e3605304-38e7-4d61-8cd3-b13bfa68bd80)
+
+
+
+
+
+
+
 # Task 1: Assign Weights to the Objectives
 
 | Objectives      | Weights |
