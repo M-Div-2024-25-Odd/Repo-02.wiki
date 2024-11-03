@@ -21,14 +21,14 @@
 
 | Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
 |-------------------|---------|----------|----------|----------|----------|
-| Chargeable        | 3       |          |          |          |          |
-| Automatic         | 9       |          |          |          |          |
-| Shape             | 5       |          |          |          |          |
-| Type of Wire      | 1       |          |          |          |          |
-| Durability        | 6       |          |          |          |          |
-| **Score (+)**     |         |          |          |          |          |
-| **Score (-)**     |         |          |          |          |          |
-| **Total**         |         |          |          |          |          |
+| Chargeable        | 3       |   datum       | -         |   -       | +         |
+| Automatic         | 9       |   datum       | -        |   +       |  ++        |
+| Shape             | 5       |   datum       |   +      |   -       | +         |
+| Type of Wire      | 1       |   datum           |  -        |  -        | ++         |
+| Durability        | 6       |   datum           |   -       |  -        |  ++        |
+| **Score (+)**     |         |          |      5    |       9   |       40   |
+| **Score (-)**     |         |          |      -34    |      -24    |    0     |
+| **Total**         |         |          |      -29    |       -15   |   40       |
 
 
 
