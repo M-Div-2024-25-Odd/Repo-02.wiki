@@ -31,7 +31,7 @@ MARKET INFORMATION:
 | Budget                                      | Rs. 3000           |           |      |          YES        |
 | Size of the machine                         | 2m x 2m x 2m         |           |       |    YES        |
 | Chargeable or not                          | Chargeable            | YES       |          |            |
-| Automatic or semi-automatic                 | Automatic             | YES       |          |            |
+| Automatic or semi-automatic                 | semi automatic             | YES       |          |            |
 | Shape of the machine                        | Any                   | YES       |          |            |
 | Notification                                | YES                   |           | YES      |            |
 | Types of wires                              | Any wire              | YES       |          |            |
