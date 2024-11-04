@@ -33,3 +33,21 @@
 | 4       |                     |                    |                      |               |     |                                  |
 | 5       |              
 
+![Team-02 xlsx - Google Sheets - Google Chrome 10_27_2024 7_14_22 PM](https://github.com/user-attachments/assets/d9b023e9-a4aa-4c27-9729-6d59977bf5c8)
+
+
+
+# Activity 2.2: Subsystem List
+
+| SL. No. | Subsystem      |
+|---------|----------------|
+| 1       |                |
+| 2       |                |
+| 3       |                |
+| 4       |                |
+| 5       |                |
+
+
+
+
+
