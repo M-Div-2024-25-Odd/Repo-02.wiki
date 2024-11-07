@@ -52,7 +52,7 @@ Identifying client's objectives :
 
 problem definition 1.1
 
-Introduce a rechargeable semi-automatic wire bending machine designed for versatility and efficiency. This innovative machine easily bends any type of wire into various shapes, meeting all your needs. Built for durability, its body can be crafted from any material that fits your specifications, ensuring it stands the test of time. Experience convenience and reliability with this essential tool!
+Introducing a semi-automatic wire bending machine designed for versatility and efficiency. This innovative machine easily bends any type of wire into various shapes, meeting all your needs. Built for durability, its body can be crafted from any material that fits your specifications, ensuring it stands the test of time. Experience convenience and reliability with this essential tool!
 
 | SI      | CONSTRAINTS       |
 |----------------|----------------|
@@ -60,11 +60,11 @@ Introduce a rechargeable semi-automatic wire bending machine designed for versat
 | 2|  2m*2m*2m |
 | 3 | 1 |
 | 4  |3kg |
-
+| 5  | versatility |
 problem definition 1.2
 
-Design a wire bending machine that is chargeable and semi-automatic with any shape of a machine, it should bend any type of wire provided and it should be highly durable as per their requirement, body of the machine of any material the budget of the machine should be around 3200rs and its size should be 2m*2m*2m and machine should bend at least 1 wires at a time and machine color should be black and it should max weigh 3kgs.
-
+Introducing a semi-automatic wire bending machine designed for versatility and efficiency. This innovative machine easily bends any type of wire into desired shapes, meeting all your needs. Built for durability, its body can be crafted from any material that fits your specifications, ensuring it stands the test of time. Experience convenience and reliability with this essential tool!
+The machine ensures functionality. With a budget of around 3200rs, this compact device, measuring 2m x 2m x 2m, is designed to efficiently bend one wire at a time. The sleek black color not only adds a professional touch but also enhances its aesthetic appeal. Weighing no more than 3 kg, this lightweight machine is perfect for versatile workspace applications.
 | SI     | functions       |
 |----------------|----------------|
 |  1 | wire bending  | 
@@ -77,7 +77,8 @@ Design a wire bending machine that is chargeable and semi-automatic with any sha
  
  problem definition 1.3
 
-Design a wire bending machine that is chargeable and semi-automatic with any shape of a machine it should bend any type of wire provided and it should be highly durable as per their requirement, the body of the machine of any material the budget of the machine should be around 3200rs and its size should be 2m*2m*2m and machine should bend at least 1 wires at a time and machine color should be black and it should max weigh 3kgs The machine should bend the wire properly and should provide all the required notification it should also control where the wire rotates on any axis, which indicates on and off it bends wire properly
+Introducing a semi-automatic wire bending machine designed for versatility and efficiency. This innovative machine easily bends any type of wire into various shapes, meeting all your needs. Built for durability, its body can be crafted from any material that fits your specifications, ensuring it stands the test of time. Experience convenience and reliability with this essential tool! The machine ensures functionality. With a budget of around 3200rs, this compact device, measuring 2m x 2m x 2m, is designed to efficiently bend one wire at a time. The sleek black color not only adds a professional touch but also enhances its aesthetic appeal. Weighing no more than 3 kg, this lightweight machine is perfect for versatile workspace applications. The machine is designed to expertly bend wire, ensuring precision at every turn while providing essential notifications. With its advanced controls, it manages the wire's rotation on any axis, guaranteeing easily bends every time. This reliable performance is crucial for achieving optimal results in your projects and indicates on and off.
  
+
  
 
