@@ -17,54 +17,32 @@
 | Type of Wire     | 1       |
 | Durability       | 6       |
 
-# Task 2: Pugh Chart for Alternative Designs
-
-| Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
-|-------------------|---------|----------|----------|----------|----------|
-| Chargeable        | 3       |   datum       | -         |   -       | +         |
-| Automatic         | 9       |   datum       | -        |   +       |  ++        |
-| Shape             | 5       |   datum       |   +      |   -       | +         |
-| Type of Wire      | 1       |   datum           |  -        |  -        | ++         |
-| Durability        | 6       |   datum           |   -       |  -        |  ++        |
-| **Score (+)**     |         |          |      5    |       9   |       40   |
-| **Score (-)**     |         |          |      -34    |      -24    |    0     |
-| **Total**         |         |          |      -29    |       -15   |   40       |
-
-
-
-![Team-02 xlsx - Google Sheets - Google Chrome 10_27_2024 7_10_49 PM](https://github.com/user-attachments/assets/52522a60-5c27-4294-872b-bdaba18f92ff)
-
-
-
-
 
 
 # Task 3: Justification for the Scores Given
 
-| Design No. | Objective             | Score Allocated | Justification for the Score |
-|------------|-----------------------|-----------------|------------------------------|
-| 1          | Battery Indicator      |                 |                              |
-|            | Ease of Use           |                 |                              |
-|            | Portability           |                 |                              |
-|            | Use of Standard Parts |                 |                              |
-|            | Cost                  |                 |                              |
-| 2          | Safety                |                 |                              |
-|            | Ease of Use           |                 |                              |
-|            | Portability           |                 |                              |
-|            | Use of Standard Parts |                 |                              |
-|            | Cost                  |                 |                              |
-| 3          | Safety                |                 |                              |
-|            | Ease of Use           |                 |                              |
-|            | Portability           |                 |                              |
-|            | Use of Standard Parts |                 |                              |
-|            | Cost                  |                 |                              |
-| 4          | Safety                |                 |                              |
-|            | Ease of Use           |                 |                              |
-|            | Portability           |                 |                              |
-|            | Use of Standard Parts |                 |                              |
-|            | Cost                  |                 |                              |
-
-
+| Design No. | Objective      | Score Allocated | Justification                        |
+|------------|----------------|-----------------|--------------------------------------|
+| **1**      | Chargeable     | 3               | Datum                                |
+|            | Semiautomatic  | 9               | Datum                                |
+|            | Shape          | 5               | Datum                                |
+|            | Type of Wire   | 1               | Datum                                |
+|            | Durability     | 6               | Datum                                |
+| **2**      | Chargeable     | -3              | It has less capacity                |
+|            | Semiautomatic  | 0               | Chain mechanism is more feasible    |
+|            | Shape          | 5               | Easily affordable shape             |
+|            | Type of Wire   | -1              | It cannot bend thick wire           |
+|            | Durability     | -12             | It has low working capacity         |
+| **3**      | Chargeable     | -6              | It shows low charging ability       |
+|            | Semiautomatic  | 9               | Pulley mechanism is more feasible   |
+|            | Shape          | -10             | It is a complicated mechanism       |
+|            | Type of Wire   | 0               | It cannot bend wire as needed       |
+|            | Durability     | 6               | It can work efficiently             |
+| **4**      | Chargeable     | 3               | It has good battery capacity        |
+|            | Semiautomatic  | 18              | Gear mechanism is more feasible     |
+|            | Shape          | 5               | It has a better shape               |
+|            | Type of Wire   | 2               | It can bend different types of wire |
+|            | Durability     | 12              | It can work better for gear mechanism |
 
 
 
