@@ -49,12 +49,7 @@ MARKET INFORMATION:
 
 Identifying clients objectives :
                                                          
-| SI No | Objectives                   |
-|-------|------------------------------|
-| 1     | Semiautomatic                 |
-| 2     | Should be portable.                |
-| 3     | user friendly to use                 |
-| 4     | Bend wire in less time                 |
+
 
 problem definition 1.1
 
