@@ -28,7 +28,7 @@ MARKET INFORMATION:
 | Questions                                   | Answers               | Objective | Function | Constraint |
 |---------------------------------------------|-----------------------|-----------|----------|------------|
 | What is the use of machine?                | Wire bending          |           | YES      |            |
-| Budget                                      | Rs. 3000           |           |      |          YES        |
+| Budget                                      | Rs. 3200           |           |      |          YES        |
 | Size of the machine                         | 2m x 2m x 2m         |           |       |    YES        |
 | Chargeable or not                          | Chargeable            | YES       |          |            |
 | Automatic or semi-automatic                 | semi automatic             | YES       |          |            |
