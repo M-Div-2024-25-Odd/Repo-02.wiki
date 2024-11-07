@@ -49,7 +49,7 @@ MARKET INFORMATION:
 
 Identifying clients objectives :
                                                          
-| Sl No | Objectives                   |
+| SI No | Objectives                   |
 |-------|------------------------------|
 | 1     | Semiautomatic                 |
 | 2     | Should be portable.                |
@@ -66,7 +66,7 @@ Design a wire bending machine which is chargeable and semi automatic with any sh
  
  problem definition 1.3
 
-Design a wire bending machine which is chargeable and semi automatic with any shape of a machine and it should bend any type of wire provided and it should be highly durable as per their requirement  ,body of the machine of any material the budget of the machine should be around 3200rs and its size should be 2m*2m*2m and machine should bend at least 1 wires at time and MACHINE the machine should be around 3200rs and its size should be 2m*2m*2m and machine should bend at least 1 wires at time and MACHINE color should be black and it should max weigh 3kgs 
+Design a wire bending machine which is chargeable and semi automatic with any shape of a machine and it should bend any type of wire provided and it should be highly durable as per their requirement  ,body of the machine of any material the budget of the machine should be around 3200rs and its size should be 2m*2m*2m and machine should bend at least 1 wires at time and MACHINE the machine should be around 3200rs and its size should be 2m*2m*2m and machine should bend at least 1 wires at time and MACHINE color should be black and it should max weigh 3kgs The machine should bend the wire properly and should provide all the required notification it should also controls where the wire rotates on any axis ,which indicates on and off it bends wire properly
  
  
 
