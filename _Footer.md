@@ -27,11 +27,10 @@ MARKET INFORMATION:
 
 | Questions                                   | Answers               | Objective | Function | Constraint |
 |---------------------------------------------|-----------------------|-----------|----------|------------|
-| What is the use of machine?                | Wire bending          |           | YES      |            |
+| What is the use of a machine?                | Wire bending          |           | YES      |            |
 | Budget                                      | Rs. 3200           |           |      |          YES        |
 | Size of the machine                         | 2m x 2m x 2m         |           |       |    YES        |
-| Chargeable or not                          | Chargeable            | YES       |          |            |
-| Automatic or semi-automatic                 | semi automatic             | YES       |          |            |
+| Automatic or semi-automatic                 | semi-automatic             | YES       |          |            |
 | Shape of the machine                        | Any                   | YES       |          |            |
 | Notification                                | YES                   |           | YES      |            |
 | Types of wires                              | Any wire              | YES       |          |            |
@@ -47,13 +46,13 @@ MARKET INFORMATION:
 
 
 
-Identifying clients objectives :
+Identifying client's objectives :
                                                          
 
 
 problem definition 1.1
 
-Design a wire bending machine which is chargeable and semi automatic with any shape of a machine and it should bend any type of wire provided and it should be highly durable as per their requirement  ,body of the machine of any material .
+Introduce a rechargeable semi-automatic wire bending machine designed for versatility and efficiency. This innovative machine easily bends any type of wire into various shapes, meeting all your needs. Built for durability, its body can be crafted from any material that fits your specifications, ensuring it stands the test of time. Experience convenience and reliability with this essential tool!
 
 | SI      | CONSTRAINTS       |
 |----------------|----------------|
@@ -64,11 +63,11 @@ Design a wire bending machine which is chargeable and semi automatic with any sh
 
 problem definition 1.2
 
-Design a wire bending machine which is chargeable and semi automatic with any shape of a machine and it should bend any type of wire provided and it should be highly durable as per their requirement  ,body of the machine of any material the budget of the machine should be around 3200rs and its size should be 2m*2m*2m and machine should bend at least 1 wires at time and MACHINE the machine should be around 3200rs and its size should be 2m*2m*2m and machine should bend at least 1 wires at time and MACHINE color should be black and it should max weigh 3kgs.
+Design a wire bending machine that is chargeable and semi-automatic with any shape of a machine, it should bend any type of wire provided and it should be highly durable as per their requirement, body of the machine of any material the budget of the machine should be around 3200rs and its size should be 2m*2m*2m and machine should bend at least 1 wires at a time and machine color should be black and it should max weigh 3kgs.
 
 | SI     | functions       |
 |----------------|----------------|
-|  1 | wire bending  |
+|  1 | wire bending  | 
 | 2  | notification |
 | 3 | control  |
 |4  | any axis  |
@@ -78,7 +77,7 @@ Design a wire bending machine which is chargeable and semi automatic with any sh
  
  problem definition 1.3
 
-Design a wire bending machine which is chargeable and semi automatic with any shape of a machine and it should bend any type of wire provided and it should be highly durable as per their requirement  ,body of the machine of any material the budget of the machine should be around 3200rs and its size should be 2m*2m*2m and machine should bend at least 1 wires at time and MACHINE the machine should be around 3200rs and its size should be 2m*2m*2m and machine should bend at least 1 wires at time and MACHINE color should be black and it should max weigh 3kgs The machine should bend the wire properly and should provide all the required notification it should also controls where the wire rotates on any axis ,which indicates on and off it bends wire properly
+Design a wire bending machine that is chargeable and semi-automatic with any shape of a machine it should bend any type of wire provided and it should be highly durable as per their requirement, the body of the machine of any material the budget of the machine should be around 3200rs and its size should be 2m*2m*2m and machine should bend at least 1 wires at a time and machine color should be black and it should max weigh 3kgs The machine should bend the wire properly and should provide all the required notification it should also control where the wire rotates on any axis, which indicates on and off it bends wire properly
  
  
 
