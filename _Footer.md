@@ -62,5 +62,5 @@ problem definition 1.1
 
 Design a semiautomatic wire bending  machine ,which should be user friendly ,braids ample amount in less time and be portable.
 
-
+Design a wire bending machine which is chargable and semi automatic with any shape of a machine and iot should bend any type of wire provided and it shoul be highly durable as per their requierment  ,body of the macheine of any material 
 
