@@ -38,7 +38,7 @@ MARKET INFORMATION:
 | Durability                                  | Highly durable        | YES       |          |            |
 | Number of wires to be bent                  | 1                     |           |       |   YES         |
 | Safety                                      | safe         | YES       |          |            |
-| Colour of machine                           | black             |           | YES      |            |
+| Color of machine                           | black             |           | YES      |            |
 | Weight of machine                           | 3 kg or less         | YES       |          |     yes       |
 | Material of the machine                     | Any                   | YES       |          |            |
 | Control                                     | Gesture               |           | YES      |            |
@@ -62,5 +62,7 @@ problem definition 1.1
 
 Design a semiautomatic wire bending  machine ,which should be user friendly ,braids ample amount in less time and be portable.
 
-Design a wire bending machine which is chargable and semi automatic with any shape of a machine and iot should bend any type of wire provided and it shoul be highly durable as per their requierment  ,body of the macheine of any material 
+Design a wire bending machine which is chargeable and semi automatic with any shape of a machine and it should bend any type of wire provided and it should be highly durable as per their requirement  ,body of the machine of any material .
+
+
 
