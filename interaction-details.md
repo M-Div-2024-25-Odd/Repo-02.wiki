@@ -5,20 +5,20 @@
 | Subsystem 1 | Subsystem 2 | Subsystem 3 |
 |--------------|--------------|--------------|
 | **Spatial**  |              |              |
-| **Data**     |              |              |
-| **Material** |              |              |
+| **Data**     | YES             |              |
+| **Material** |              |    YES          |
 
 | Subsystem 2 | Subsystem 1 | Subsystem 3 |
 |--------------|--------------|--------------|
-| **Spatial**  |              |              |
+| **Spatial**  |      YES        |   YES           |
 | **Data**     |              |              |
 | **Material** |              |              |
 
 | Subsystem 3 | Subsystem 1 | Subsystem 2 |
 |--------------|--------------|--------------|
 | **Spatial**  |              |              |
-| **Data**     |              |              |
-| **Material** |        
+| **Data**     |              |      YES        |
+| **Material** |       YES 
 
 
 
@@ -41,11 +41,10 @@
 
 | SL. No. | Subsystem      |
 |---------|----------------|
-| 1       |                |
-| 2       |                |
-| 3       |                |
-| 4       |                |
-| 5       |                |
+| 1       |      POSITIONING UNIT          |
+| 2       |   INTERFACE UNIT             |
+| 3       |    ROTATING UNIT            |
+
 
 
 
