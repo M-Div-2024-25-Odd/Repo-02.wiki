@@ -60,6 +60,13 @@ problem definition 1.1
 
 Design a wire bending machine which is chargeable and semi automatic with any shape of a machine and it should bend any type of wire provided and it should be highly durable as per their requirement  ,body of the machine of any material .
 
+| Column 1       | Column 2       |
+|----------------|----------------|
+|   |  |
+| |   |
+|  |  |
+|   | |
+
 problem definition 1.2
 
 Design a wire bending machine which is chargeable and semi automatic with any shape of a machine and it should bend any type of wire provided and it should be highly durable as per their requirement  ,body of the machine of any material the budget of the machine should be around 3200rs and its size should be 2m*2m*2m and machine should bend at least 1 wires at time and MACHINE the machine should be around 3200rs and its size should be 2m*2m*2m and machine should bend at least 1 wires at time and MACHINE color should be black and it should max weigh 3kgs 
