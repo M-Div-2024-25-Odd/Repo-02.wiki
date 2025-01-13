@@ -14,3 +14,17 @@ stand
 
 
 ![rollers _ Part Studio 13 - Google Chrome 1_13_2025 3_59_18 PM](https://github.com/user-attachments/assets/fa4b4b1e-fcb2-4823-8303-4c09bab5c566)
+
+
+
+
+
+2d sketches
+
+![WhatsApp Image 2025-01-13 at 4 06 04 PM](https://github.com/user-attachments/assets/36c4b7a7-ffb2-4891-a7d1-6371f5ddd817)
+
+
+![WhatsApp Image 2025-01-13 at 4 06 33 PM](https://github.com/user-attachments/assets/0cfec3cc-4c2a-40cb-af93-372cc6c168c0)
+
+![WhatsApp Image 2025-01-13 at 4 06 52 PM](https://github.com/user-attachments/assets/6c77c7c1-c551-49b8-bbe5-58803d63ce42)
+
