@@ -76,7 +76,7 @@ The machine ensures functionality. With a budget of around 3200rs, this compact 
  
  problem definition 1.3
 
-
+ The wire bending machine will perform several key functions: it will bend one wire at a time, operate semi-automatically, and allow for the bending of wires in fixed lengths. The machine will have an indicator to show when it is powered on or off, ensuring clear user feedback. It will be capable of accumulating the wire after the bending process is complete. The machine will work on electric supply, be lightweight (3 kg or less), and have safety features to protect the user during operation. Additionally, it will be designed to handle any type of wire and ensure durable, efficient performance
  
 
  
