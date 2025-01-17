@@ -48,11 +48,9 @@ MARKET INFORMATION:
 
 Identifying client's objectives :
                                                          
-
+Design a semi-automatic, user-friendly, and highly durable machine that can bend various types of wires efficiently. It should be compact, with a size of 1.5ft x 1.5ft, and operate within a budget of Rs. 3200. The machine must weigh 3 kg or less, work on electric supply, and be capable of bending one wire at a time. It should include safety features, an indicator for operation status, and the ability to accumulate the wire after bending. Additionally, the machine should be ready within one month and allow for bending wires in fixed lengths
 
 problem definition 1.1
-
-Introducing a semi-automatic wire bending machine designed for versatility and efficiency. This innovative machine easily bends any type of wire into various shapes, meeting all your needs. Built for durability, its body can be crafted from any material that fits your specifications, ensuring it stands the test of time. Experience convenience and reliability with this essential tool!
 
 | SI      | CONSTRAINTS       |
 |----------------|----------------|
@@ -65,6 +63,7 @@ problem definition 1.2
 
 Introducing a semi-automatic wire bending machine designed for versatility and efficiency. This innovative machine easily bends any type of wire into desired shapes, meeting all your needs. Built for durability, its body can be crafted from any material that fits your specifications, ensuring it stands the test of time. Experience convenience and reliability with this essential tool!
 The machine ensures functionality. With a budget of around 3200rs, this compact device, measuring 2m x 2m x 2m, is designed to efficiently bend one wire at a time. The sleek black color not only adds a professional touch but also enhances its aesthetic appeal. Weighing no more than 3 kg, this lightweight machine is perfect for versatile workspace applications.
+
 | SI     | functions       |
 |----------------|----------------|
 |  1 | wire bending  | 
@@ -77,7 +76,7 @@ The machine ensures functionality. With a budget of around 3200rs, this compact 
  
  problem definition 1.3
 
-Introducing a semi-automatic wire bending machine designed for versatility and efficiency. This innovative machine easily bends any type of wire into various shapes, meeting all your needs. Built for durability, its body can be crafted from any material that fits your specifications, ensuring it stands the test of time. Experience convenience and reliability with this essential tool! The machine ensures functionality. With a budget of around 3200rs, this compact device, measuring 2m x 2m x 2m, is designed to efficiently bend one wire at a time. The sleek black color not only adds a professional touch but also enhances its aesthetic appeal. Weighing no more than 3 kg, this lightweight machine is perfect for versatile workspace applications. The machine is designed to expertly bend wire, ensuring precision at every turn while providing essential notifications. With its advanced controls, it manages the wire's rotation on any axis, guaranteeing easily bends every time. This reliable performance is crucial for achieving optimal results in your projects and indicates on and off.
+
  
 
  
